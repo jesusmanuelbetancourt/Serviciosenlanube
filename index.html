@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FashionStyle</title>
+  <link rel="stylesheet" href="bootstrap.min.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">FashionStyle</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+              data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" 
+              aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Novedades</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Colecciones</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" 
+               data-bs-toggle="dropdown" aria-expanded="false">
+              Categorías
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Vestidos</a></li>
+              <li><a class="dropdown-item" href="#">Accesorios</a></li>
+              <li><a class="dropdown-item" href="#">Zapatos</a></li>
+              <li><a class="dropdown-item" href="#">Moda Hombre</a></li>
+              <li><a class="dropdown-item" href="#">Moda Mujer</a></li>
+            </ul>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search"/>
+          <button class="btn btn-outline-success" type="submit">Buscar</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+<div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="img/img1.jpg" class="d-block w-100" alt="..." height="700">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Colección Primavera 2026</h5>
+        <p>Looks frescos y modernos para esta temporada.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="img/img2.jpg" class="d-block w-100" alt="..." height="700">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Estilo Elegante</h5>
+        <p>Vestidos y accesorios para ocasiones especiales.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="img/img3.jpg" class="d-block w-100" alt="..." height="700">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Moda Urbana</h5>
+        <p>Streetwear y tendencias juveniles.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>  
+
+<div class="container text-center" style="margin-top: 100px;">
+  <div class="row">
+    <div class="col">
+      <div class="card" style="width: 18rem;">
+        <img src="img/img4.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Vestido Elegante</h5>
+          <p class="card-text">Perfecto para eventos nocturnos.</p>
+          <a href="#" class="btn btn-primary">Ver colección</a>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card" style="width: 18rem;">
+        <img src="img/img2.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Look Urbano</h5>
+          <p class="card-text">Estilo streetwear para el día a día.</p>
+          <a href="#" class="btn btn-primary">Ver colección</a>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card" style="width: 18rem;">
+        <img src="img/img6.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Accesorios Chic</h5>
+          <p class="card-text">Detalles que marcan la diferencia.</p>
+          <a href="#" class="btn btn-primary">Ver colección</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="bootstrap.bundle.min.js"></script>
+</body>
+</html>
